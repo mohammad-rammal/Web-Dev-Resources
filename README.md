@@ -21,6 +21,10 @@ Welcome to the **Web-Dev-Resources** repository! This repository is a curated co
   - [CSS Interview Questions](https://www.linkedin.com/posts/mohammad-rammal_css-interview-questions-activity-7223560390507458560-xy34/)
 
 
+### JavaScript and JSON Resources
+- **Short written troubleshooting guide**
+  - [Common JSON Parse Errors and How to Fix Them](https://bestjson.com/learn/fix-json-parse-errors) — Missing commas, quotes, escaped JSON and truncated responses; review repairs before using the result.
+
 ## Getting Started
 
 1. **Explore the Resources:**
